@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harry Potter Characters</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="page">
+    <header class="page-header">
+      <h1>Harry Potter</h1>
+      <p>Просмотреть всех персонажей из вселенной Гарри Поттера</p>
+    </header>
+
+    <section class="filters">
+      <div class="filter">
+        <label for="name">Имя</label>
+        <input id="name" type="text" placeholder="Hermione">
+      </div>
+
+      <div class="filter">
+        <label for="school">Факультет</label>
+        <select id="school">
+          <option value="">Выберайте</option>
+          <option value="Gryffindor">Gryffindor</option>
+          <option value="Slytherin">Slytherin</option>
+          <option value="Ravenclaw">Ravenclaw</option>
+          <option value="Hufflepuff">Hufflepuff</option>
+        </select>
+      </div>
+    </section>
+
+    <div class="cardbox"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
